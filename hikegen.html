@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hike Generator</title>
+    <link rel="stylesheet" href="hikegenstyle.css">
+</head>
+<body>
+
+    <div class="background">
+        <button id="find-hike">Find a Hike</button>
+    </div>
+
+    <div id="hike-popup" class="popup">
+        <div class="popup-content">
+            <button id="close-popup" class="close-button">&times;</button>
+
+            <h2 id="hike-name"></h2>
+            <p id="hike-distance"></p>
+            <p id="hike-elevation"></p>
+            <p id="hike-difficulty"></p>
+
+            <a id="alltrails-link" href="#" target="_blank">
+                View on AllTrails
+            </a>
+            <p>
+            <a href="#" id="find-another">Find Another Trail</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="hikegen.js"></script>
+</body>
+</html>
